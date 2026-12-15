@@ -7,30 +7,31 @@ I'm an MSc graduate in **Mechatronics Engineering** from the **University of Rom
 
 My background combines robotics research and mechanical engineering experience in automotive production environments. I'm interested in **funded PhD research** and **engineering opportunities** involving perception, autonomous systems, robotics/mechatronics integration and reliable industrial systems.
 
-### Featured engineering project
+## Featured project
 
-[![Computed 6R kinematic chain and an idealized wall raster — educational simulation](https://raw.githubusercontent.com/Masoudzavi/robotic-wall-painting-simulator/main/docs/media/simulation_overview.png)](https://github.com/Masoudzavi/robotic-wall-painting-simulator)
+### KUKA KR 20 R3100 — Robotic Wall-Painting Feasibility Study
 
-**[6-DOF Robotic Wall-Painting Simulator](https://github.com/Masoudzavi/robotic-wall-painting-simulator)**  
-A reproducible, **AI-assisted Python reconstruction** of a 2024 MSc group design: source-derived DH kinematics, inverse-kinematics diagnostics, idealized wall-coverage paths, and simulated task-state recovery. Includes tests, generated figures, an interactive case study and [guided lessons for MSc students](https://github.com/Masoudzavi/robotic-wall-painting-simulator/blob/main/docs/learn/START_HERE.md).
+A reproducible robotics engineering project developed from my MSc work at the University of Rome Tor Vergata. The study integrates verified robot kinematics, orientation-constrained inverse kinematics, geometric clearance analysis, joint-velocity constraints, base-placement sensitivity studies and interactive educational resources.
 
-[**Explore the project**](https://github.com/Masoudzavi/robotic-wall-painting-simulator) · [**Interactive case study**](https://masoudzavi.github.io/robotic-wall-painting-simulator/) · [**Start learning**](https://github.com/Masoudzavi/robotic-wall-painting-simulator/blob/main/docs/learn/START_HERE.md)
+The project includes 25 numerical study cases, automated verification, documented engineering assumptions, reproducible figures and guided learning materials for robotics and mechatronics students.
 
-> The university project was original **group coursework**; the new software was built with AI assistance. This is an educational numerical demonstrator, not a physical robot-painting system or a calibrated KUKA controller. [Read the provenance and limits](https://github.com/Masoudzavi/robotic-wall-painting-simulator/blob/main/ATTRIBUTION.md).
+[**Repository**](https://github.com/Masoudzavi/robotic-wall-painting-simulator) · [**Live study**](https://masoudzavi.github.io/robotic-wall-painting-simulator/) · [**Research Gallery**](https://masoudzavi.github.io/robotic-wall-painting-simulator/research.html) · [**Learning path**](https://github.com/Masoudzavi/robotic-wall-painting-simulator/blob/v1.1.0/docs/learn/START_HERE.md) · [**Release v1.1.0**](https://github.com/Masoudzavi/robotic-wall-painting-simulator/releases/tag/v1.1.0)
 
-### Research and engineering focus
+[![KUKA KR 20 R3100 simulation showing accepted roller poses on four sampled strokes, with labelled gaps between sequences](https://raw.githubusercontent.com/Masoudzavi/robotic-wall-painting-simulator/v1.1.0/docs/media/v1_1/roller_check.gif)](https://masoudzavi.github.io/robotic-wall-painting-simulator/)
 
-- **Robotics research:** robot perception, RGB-D/IMU sensing, visual–inertial odometry, and experimental evaluation.
-- **Mechatronics:** manipulator kinematics, mechanisms, modelling, simulation and control fundamentals.
-- **Engineering practice:** equipment reliability, integration testing, troubleshooting and manufacturing environments.
-- **Tools demonstrated in the featured project:** Python, NumPy, SciPy, numerical testing and technical documentation.
+*The animation shows accepted simulated poses. Blank frames mark gaps or changes of stroke. The [study limitations](https://masoudzavi.github.io/robotic-wall-painting-simulator/#limitations) explain what remains untested on hardware.*
 
-### Why I share code
+## Research and engineering focus
 
-I want my GitHub to be useful to both research collaborators and **robotics/mechatronics students**. Each public project aims to explain the engineering question, document assumptions, share reproducible code, and be transparent about what has *not* been validated.
+- **Robotics research** — Robot perception, RGB-D/IMU sensing, visual–inertial odometry and experimental evaluation.
+- **Mechatronics** — Manipulator kinematics, mechanisms, mathematical modelling, simulation and control fundamentals.
+- **Engineering practice** — Equipment reliability, integration testing, troubleshooting and manufacturing environments.
+- **Scientific computing** — Python, NumPy, SciPy, Matplotlib, pytest and GitHub Actions.
 
-### Connect
+I share reproducible code and guided examples so researchers and students can examine the assumptions, rerun the analysis and interpret the results. The [project credits](https://github.com/Masoudzavi/robotic-wall-painting-simulator/blob/v1.1.0/ATTRIBUTION.md) distinguish the original group coursework from the AI-assisted software reconstruction.
 
-I'm open to relevant **PhD collaborations and robotics/mechatronics engineering opportunities**. For questions about the educational material, open an [issue on the project](https://github.com/Masoudzavi/robotic-wall-painting-simulator/issues/new/choose).
+## Connect
+
+I'm open to relevant **PhD collaborations and robotics/mechatronics engineering opportunities**. For questions about the educational material, [open a project issue](https://github.com/Masoudzavi/robotic-wall-painting-simulator/issues/new).
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/masoud-esmaeili-311a598b/)
