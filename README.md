@@ -29,9 +29,9 @@ It includes ten lessons, twelve interactive demonstrations, four flagship labora
 
 [**Repository**](https://github.com/Masoudzavi/adaptive-cruise-control-lab) · [**Live laboratory**](https://masoudzavi.github.io/adaptive-cruise-control-lab/) · [**Research Gallery**](https://masoudzavi.github.io/adaptive-cruise-control-lab/gallery.html) · [**Release v1.0.0**](https://github.com/Masoudzavi/adaptive-cruise-control-lab/releases/tag/v1.0.0)
 
-[![Adaptive cruise control replay: a PID, an LQR with observer and a PID with measured rate follow a leader that brakes to a stop](https://raw.githubusercontent.com/Masoudzavi/adaptive-cruise-control-lab/v1.0.0/docs/assets/replay.gif)](https://masoudzavi.github.io/adaptive-cruise-control-lab/)
+[![Adaptive Cruise Control Lab: the title, the research question and the laboratory view in which a PID and an LQR follower keep their distance behind a leader](https://raw.githubusercontent.com/Masoudzavi/adaptive-cruise-control-lab/ff010a57add7debb359831340b78a052534a3edd/docs/assets/hero.png)](https://masoudzavi.github.io/adaptive-cruise-control-lab/)
 
-*Simulation of one braking scenario drawn from the project's verified data. It is an educational model, not driver-assistance software.*
+*The homepage of the live laboratory, where the full interactive replay and the four laboratories run. It is an educational simulation, not driver-assistance software.*
 
 ## Research and engineering focus
 
