@@ -21,6 +21,18 @@ The project includes 25 numerical study cases, automated verification, documente
 
 *The animation shows accepted simulated poses. Blank frames mark gaps or changes of stroke. The [study limitations](https://masoudzavi.github.io/robotic-wall-painting-simulator/#limitations) explain what remains untested on hardware.*
 
+### Adaptive Cruise Control Lab — From PID to Observer-Based Optimal Control
+
+*How do you control a vehicle when you don't know what the driver ahead will do next?* An interactive control-engineering laboratory built from my MSc Control of Mechanical Systems study. It derives and tests vehicle dynamics, a PID designed by pole placement, LQR with the Riccati equation and a rotatable Lyapunov ellipsoid, an observer that recovers relative speed from the gap alone, and a frequency-domain analysis, then examines where each design breaks.
+
+It includes ten lessons, twelve interactive demonstrations, four flagship laboratories and nine verified research figures. The original MATLAB analysis is replayed as written and its conclusions are re-checked, with the corrections documented as errata.
+
+[**Repository**](https://github.com/Masoudzavi/adaptive-cruise-control-lab) · [**Live laboratory**](https://masoudzavi.github.io/adaptive-cruise-control-lab/) · [**Research Gallery**](https://masoudzavi.github.io/adaptive-cruise-control-lab/gallery.html) · [**Release v1.0.0**](https://github.com/Masoudzavi/adaptive-cruise-control-lab/releases/tag/v1.0.0)
+
+[![Adaptive cruise control replay: a PID, an LQR with observer and a PID with measured rate follow a leader that brakes to a stop](https://raw.githubusercontent.com/Masoudzavi/adaptive-cruise-control-lab/v1.0.0/docs/assets/replay.gif)](https://masoudzavi.github.io/adaptive-cruise-control-lab/)
+
+*Simulation of one braking scenario drawn from the project's verified data. It is an educational model, not driver-assistance software.*
+
 ## Research and engineering focus
 
 - **Robotics research** — Robot perception, RGB-D/IMU sensing, visual–inertial odometry and experimental evaluation.
