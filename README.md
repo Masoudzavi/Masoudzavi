@@ -3,11 +3,11 @@
 **Robotics & Mechatronics Engineer**  
 *Robot perception · Visual–inertial odometry · Sensor fusion · Robot mechanics · Industrial automation*
 
-I'm an MSc graduate in **Mechatronics Engineering** from the **University of Rome Tor Vergata**. I completed my thesis research at **Eindhoven University of Technology (TU/e)**, investigating static-edge visual–inertial odometry for humanoid robots in dynamic environments.
+I'm an MSc graduate in **Mechatronics Engineering** from the **University of Rome Tor Vergata**. I completed my thesis research at the **Robotics Laboratory at Eindhoven University of Technology (TU/e)**, investigating static-edge visual–inertial odometry for humanoid robots in dynamic environments.
 
 My background combines robotics research and mechanical engineering experience in automotive production environments. I'm interested in **funded PhD research** and **engineering opportunities** involving perception, autonomous systems, robotics/mechatronics integration and reliable industrial systems.
 
-## Featured project
+## Featured projects
 
 ### KUKA KR 20 R3100 — Robotic Wall-Painting Feasibility Study
 
@@ -40,7 +40,7 @@ It includes ten lessons, twelve interactive demonstrations, four flagship labora
 - **Engineering practice** — Equipment reliability, integration testing, troubleshooting and manufacturing environments.
 - **Scientific computing** — Python, NumPy, SciPy, Matplotlib, pytest and GitHub Actions.
 
-I share reproducible code and guided examples so researchers and students can examine the assumptions, rerun the analysis and interpret the results. The [project credits](https://github.com/Masoudzavi/robotic-wall-painting-simulator/blob/v1.1.0/ATTRIBUTION.md) distinguish the original group coursework from the AI-assisted software reconstruction.
+I share reproducible code and guided examples so researchers and students can examine the assumptions, rerun the analysis and interpret the results. The [project credits](https://github.com/Masoudzavi/robotic-wall-painting-simulator/blob/v1.1.0/ATTRIBUTION.md) distinguish the original group coursework from the later software reconstruction.
 
 ## Connect
 
