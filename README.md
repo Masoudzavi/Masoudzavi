@@ -7,6 +7,8 @@ I'm an MSc graduate in **Mechatronics Engineering** from the **University of Rom
 
 My background combines robotics research and mechanical engineering experience in automotive production environments. I'm interested in **funded PhD research** and **engineering opportunities** involving perception, autonomous systems, robotics/mechatronics integration and reliable industrial systems.
 
+[**Professional portfolio**](https://masoudzavi.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/masoud-esmaeili-311a598b/)
+
 ## Featured projects
 
 ### KUKA KR 20 R3100 — Robotic Wall-Painting Feasibility Study
