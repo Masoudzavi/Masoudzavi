@@ -11,6 +11,18 @@ My background combines robotics research and mechanical engineering experience i
 
 ## Featured projects
 
+### Vehicle Dynamics & Active Steering Lab
+
+**Independent Engineering Project · 2026**
+
+A reproducible engineering laboratory for lateral vehicle dynamics, active steering, feedback control, robustness and state estimation. It compares six steering controller designs under one disturbance, adds actuator limits, Luenberger and Kalman estimation and robustness studies, and marks where the linear model stops being credible.
+
+[**Repository**](https://github.com/Masoudzavi/vehicle-dynamics-active-steering-lab) · [**Interactive laboratory**](https://masoudzavi.github.io/vehicle-dynamics-active-steering-lab/drive.html) · [**Research Gallery**](https://masoudzavi.github.io/vehicle-dynamics-active-steering-lab/research.html) · [**Release v1.0.0**](https://github.com/Masoudzavi/vehicle-dynamics-active-steering-lab/releases/tag/v1.0.0)
+
+[![Vehicle Dynamics & Active Steering Lab: a top view of the single-track vehicle model with tire forces and slip angles, above its yaw-rate and lateral-velocity responses](https://raw.githubusercontent.com/Masoudzavi/vehicle-dynamics-active-steering-lab/v1.0.0/docs/assets/hero.png)](https://masoudzavi.github.io/vehicle-dynamics-active-steering-lab/)
+
+*Computed from a linear single-track model with course-derived parameters. It is a simulation study, without validation on a vehicle.*
+
 ### KUKA KR 20 R3100 — Robotic Wall-Painting Feasibility Study
 
 A reproducible robotics engineering project developed from my MSc work at the University of Rome Tor Vergata. The study integrates verified robot kinematics, orientation-constrained inverse kinematics, geometric clearance analysis, joint-velocity constraints, base-placement sensitivity studies and interactive educational resources.
