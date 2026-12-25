@@ -17,7 +17,7 @@ My background combines robotics research and mechanical engineering experience i
 
 A reproducible engineering laboratory for lateral vehicle dynamics, active steering, feedback control, robustness and state estimation. It compares six steering controller designs under one disturbance, adds actuator limits, Luenberger and Kalman estimation and robustness studies, and marks where the linear model stops being credible.
 
-[**Repository**](https://github.com/Masoudzavi/vehicle-dynamics-active-steering-lab) · [**Interactive laboratory**](https://masoudzavi.github.io/vehicle-dynamics-active-steering-lab/drive.html) · [**Research Gallery**](https://masoudzavi.github.io/vehicle-dynamics-active-steering-lab/research.html) · [**Release v1.0.0**](https://github.com/Masoudzavi/vehicle-dynamics-active-steering-lab/releases/tag/v1.0.0)
+[**Repository**](https://github.com/Masoudzavi/vehicle-dynamics-active-steering-lab) · [**Interactive laboratory**](https://masoudzavi.github.io/vehicle-dynamics-active-steering-lab/drive.html) · [**Research Gallery**](https://masoudzavi.github.io/vehicle-dynamics-active-steering-lab/research.html) · [**Release v1.0.1**](https://github.com/Masoudzavi/vehicle-dynamics-active-steering-lab/releases/tag/v1.0.1)
 
 [![Vehicle Dynamics & Active Steering Lab: a top view of the single-track vehicle model with tire forces and slip angles, above its yaw-rate and lateral-velocity responses](https://raw.githubusercontent.com/Masoudzavi/vehicle-dynamics-active-steering-lab/v1.0.0/docs/assets/hero.png)](https://masoudzavi.github.io/vehicle-dynamics-active-steering-lab/)
 
