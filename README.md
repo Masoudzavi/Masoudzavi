@@ -11,6 +11,18 @@ My background combines robotics research and mechanical engineering experience i
 
 ## Featured projects
 
+### Cart–Pendulum Dynamics & Balance Control Lab
+
+**Independent Engineering Project · 2026**
+
+How far can one force on a cart go in holding an inverted pendulum? An exact nonlinear model, pole placement, LQR and input-output linearisation, studied under actuator and rail limits, disturbances, sampled control and state estimation, with 14 lessons and browser laboratories. It extends a 2025 university control study.
+
+[**Repository**](https://github.com/Masoudzavi/cart-pendulum-balance-control-lab) · [**Interactive laboratory**](https://masoudzavi.github.io/cart-pendulum-balance-control-lab/) · [**Research summary**](https://masoudzavi.github.io/cart-pendulum-balance-control-lab/research/index.html) · [**Release v1.0.0**](https://github.com/Masoudzavi/cart-pendulum-balance-control-lab/releases/tag/v1.0.0)
+
+[![Two simulated carts balancing a pole from the same lean: pole placement has reached the end of the rail, LQR is still recovering](https://raw.githubusercontent.com/Masoudzavi/cart-pendulum-balance-control-lab/v1.0.0/docs/hero.png)](https://masoudzavi.github.io/cart-pendulum-balance-control-lab/)
+
+*A simulation study, without validation on hardware.*
+
 ### Vehicle Dynamics & Active Steering Lab
 
 **Independent Engineering Project · 2026**
